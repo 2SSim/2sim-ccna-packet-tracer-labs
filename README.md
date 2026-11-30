@@ -76,6 +76,7 @@
 <summary><b>📁 IP Services</b></summary>
 
 - [HSRP Configuration](ip-services/24-hsrp-configuration/notes.md)
+- [NTP](ip-services/31-ntp/notes.md)
 
 </details>
 ---
