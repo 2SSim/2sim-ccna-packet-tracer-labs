@@ -63,13 +63,13 @@ R2(config)# ip dhcp excluded-address 203.0.113.1
 R2(config)# ip dhcp pool POOL1
 R2(dhcp-config)# network 192.168.1.0 255.255.255.0
 R2(dhcp-config)# dns-server 8.8.8.8
-R2(dhcp-config)# domain-name 2SSim
+R2(dhcp-config)# domain-name 2SSim.com
 R2(dhcp-config)# default-router 192.168.1.1
 R2(dhcp-config)# exit
 R2(config)# ip dhcp pool POOL2
 R2(dhcp-config)# network 192.168.2.0 255.255.255.0
 R2(dhcp-config)# dns-server 8.8.8.8
-R2(dhcp-config)# domain-name 2SSim
+R2(dhcp-config)# domain-name 2SSim.com
 R2(dhcp-config)# default-router 192.168.2.1
 R2(dhcp-config)# exit
 R2(config)# ip dhcp pool POOL3
@@ -113,12 +113,12 @@ ip dhcp pool POOL1
  network 192.168.1.0 255.255.255.0
  default-router 192.168.1.1
  dns-server 8.8.8.8
- domain-name 2SSim
+ domain-name 2SSim.com
 ip dhcp pool POOL2
  network 192.168.2.0 255.255.255.0
  default-router 192.168.2.1
  dns-server 8.8.8.8
- domain-name 2SSim
+ domain-name 2SSim.com
 ip dhcp pool POOL3
  network 203.0.113.0 255.255.255.252
 ```
@@ -186,8 +186,8 @@ I ran `ipconfig /renew` on both PCs.
 
 | PC | IPv4 address | Mask | Default gateway | DNS | DHCP server | DNS suffix |
 |---|---|---|---|---|---|---|
-| PC1 | 192.168.1.12 | 255.255.255.0 | 192.168.1.1 | 8.8.8.8 | 203.0.113.1 | 2SSim |
-| PC2 | 192.168.2.11 | 255.255.255.0 | 192.168.2.1 | 8.8.8.8 | 192.168.2.1 | 2SSim |
+| PC1 | 192.168.1.12 | 255.255.255.0 | 192.168.1.1 | 8.8.8.8 | 203.0.113.1 | 2SSim.com |
+| PC2 | 192.168.2.11 | 255.255.255.0 | 192.168.2.1 | 8.8.8.8 | 192.168.2.1 | 2SSim.com |
 
 ```
 PC1: C:\>ipconfig /renew
@@ -200,7 +200,7 @@ PC1: C:\>ipconfig /renew
 ```
 PC1: C:\>ipconfig /all
 FastEthernet0 Connection:(default port)
-   Connection-specific DNS Suffix..: 2SSim
+   Connection-specific DNS Suffix..: 2SSim.com
    Physical Address................: 0030.F238.8690
    IPv4 Address....................: 192.168.1.12
    Subnet Mask.....................: 255.255.255.0
@@ -263,7 +263,7 @@ R1(config-if)# no shutdown
 
 
 ## Things to note
-- The PCs show 2SSim as their DNS suffix because that is the domain I put in the pools.
+- The PCs show 2SSim.com as their DNS suffix because that is the domain I put in the pools.
 - PC1's DHCP server shows as 203.0.113.1 (R2's WAN address), while PC2's shows 192.168.2.1 (R2's address on PC2's LAN).
 - PC1 got 192.168.1.12, not 192.168.1.11. PC2 got 192.168.2.11, the first address after the excluded range. I didn't look into why PC1 skipped .11.
 - `Excluded addresses` shows 3 on every pool, including POOL3 where I excluded one address and POOL1 where I excluded ten. I didn't look into why.
