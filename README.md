@@ -79,6 +79,7 @@
 - [NTP](ip-services/31-ntp/notes.md)
 - [DNS](ip-services/32-dns/notes.md)
 - [DHCP](ip-services/33-dhcp/notes.md)
+- [SNMP](ip-services/34-snmp/notes.md)
 
 </details>
 ---
