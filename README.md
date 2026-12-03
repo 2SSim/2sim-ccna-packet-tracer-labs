@@ -80,6 +80,7 @@
 - [DNS](ip-services/32-dns/notes.md)
 - [DHCP](ip-services/33-dhcp/notes.md)
 - [SNMP](ip-services/34-snmp/notes.md)
+- [Syslog](ip-services/35-syslog/notes.md)
 
 </details>
 ---
