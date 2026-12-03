@@ -143,7 +143,7 @@ R1#
 *Feb 28, 17:04:14.044: SYS-5-CONFIG_I: Configured from console by console
 ```
 
-The command `terminal monitor` has to be run in every new remote session.
+The command `terminal monitor` has to be run in every new remote session in real networks, but the log messages appear across telnet sessions in Packet Tracer.
 
 ### Buffer:
 
