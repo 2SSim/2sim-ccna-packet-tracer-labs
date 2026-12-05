@@ -2,7 +2,7 @@
 
 <p align="center">Documenting my CCNA prep — networking fundamentals, Packet Tracer labs, and key concepts as I study toward certification.</p>
 
-**Status:** Currently studying FTP & TFTP
+**Status:** Currently studying NAT
 
 ---
 
@@ -82,6 +82,7 @@
 - [SNMP](ip-services/34-snmp/notes.md)
 - [Syslog](ip-services/35-syslog/notes.md)
 - [SSH](ip-services/36-ssh/notes.md)
+- [FTP & TFTP](ip-services/37-ftp-and-tftp/notes.md)
 
 </details>
 ---
