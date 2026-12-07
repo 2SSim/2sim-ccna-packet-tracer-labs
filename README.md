@@ -83,6 +83,7 @@
 - [Syslog](ip-services/35-syslog/notes.md)
 - [SSH](ip-services/36-ssh/notes.md)
 - [FTP & TFTP](ip-services/37-ftp-and-tftp/notes.md)
+- [Static NAT](ip-services/38-static-nat/notes.md)
 
 </details>
 ---
