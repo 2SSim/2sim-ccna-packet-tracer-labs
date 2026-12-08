@@ -311,6 +311,6 @@ Dynamic mappings:
 ```
 
 ## Things to note
-- The table only ever showed `icmp` and `udp` entries for the dynamic mappings. The `---` entries I saw for the static mappings in the [previous lab](.../.../38-static-nat/notes.md) never appeared here.
+- The table only ever showed `icmp` and `udp` entries for the dynamic mappings. The `---` entries I saw for the static mappings in the [previous lab](../38-static-nat/notes.md) never appeared here.
 - The pool line in `show ip nat statistics` showed `misses 4` and `allocated 0 (0%)` while `refCount` was 2. I didn't look into what the 4 counts meant or why allocated shows 0.
 - The table was already empty before I manually cleared the NAT translations, so `clear ip nat translation *` had nothing to clear. `no ip nat pool` was still refused with `Pool POOL1 in use`, and it only worked after I removed the `ip nat inside source` line.
