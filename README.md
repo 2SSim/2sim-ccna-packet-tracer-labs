@@ -86,6 +86,7 @@
 - [FTP & TFTP](ip-services/37-ftp-and-tftp/notes.md)
 - [Static NAT](ip-services/38-static-nat/notes.md)
 - [Dynamic NAT](ip-services/39-dynamic-nat/notes.md)
+- [QoS](ip-services/41-qos/notes.md)
 
 </details>
 ---
