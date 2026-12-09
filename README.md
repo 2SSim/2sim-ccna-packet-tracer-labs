@@ -40,6 +40,7 @@
 - [Configuring Spanning Tree](switching-and-vlans/16-configuring-spanning-tree/notes.md)
 - [Rapid STP](switching-and-vlans/17-rapid-stp/notes.md)
 - [EtherChannel](switching-and-vlans/18-etherchannel/notes.md)
+- [Voice VLANs](switching-and-vlans/40-voice-vlans/notes.md)
 
 </details>
 
