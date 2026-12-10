@@ -2,7 +2,7 @@
 
 <p align="center">Documenting my CCNA prep — networking fundamentals, Packet Tracer labs, and key concepts as I study toward certification.</p>
 
-**Status:** Currently studying QoS
+**Status:** Currently studying DHCP Snooping
 
 ---
 
@@ -70,6 +70,7 @@
 - [Basic Device Security](basic-network-security/04-basic-device-security/notes.md)
 - [Standard ACLs](basic-network-security/28-standard-acls/notes.md)
 - [Extended ACLs](basic-network-security/29-extended-acls/notes.md)
+- [Port Security](basic-network-security/42-port-security/notes.md)
 
 </details>
 
