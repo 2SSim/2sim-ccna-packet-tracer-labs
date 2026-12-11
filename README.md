@@ -2,7 +2,7 @@
 
 <p align="center">Documenting my CCNA prep — networking fundamentals, Packet Tracer labs, and key concepts as I study toward certification.</p>
 
-**Status:** Currently studying DHCP Snooping
+**Status:** Currently studying Dynamic ARP Inspection
 
 ---
 
@@ -71,6 +71,7 @@
 - [Standard ACLs](basic-network-security/28-standard-acls/notes.md)
 - [Extended ACLs](basic-network-security/29-extended-acls/notes.md)
 - [Port Security](basic-network-security/42-port-security/notes.md)
+- [DHCP Snooping](basic-network-security/43-dhcp-snooping/notes.md)
 
 </details>
 
