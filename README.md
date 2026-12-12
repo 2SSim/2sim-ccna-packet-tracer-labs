@@ -41,6 +41,7 @@
 - [Rapid STP](switching-and-vlans/17-rapid-stp/notes.md)
 - [EtherChannel](switching-and-vlans/18-etherchannel/notes.md)
 - [Voice VLANs](switching-and-vlans/40-voice-vlans/notes.md)
+- [STP & HSRP Synchronization](switching-and-vlans/45-stp-and-hsrp-synchronization/notes.md)
 
 </details>
 
