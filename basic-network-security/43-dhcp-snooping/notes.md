@@ -12,7 +12,7 @@ Make R1 a DHCP server, turn on DHCP snooping on SW1 and SW2 with the uplinks tru
 
 One LAN, 192.168.1.0/24. R1 connects to SW1, SW1 connects to SW2, and the three PCs connect to SW2. The PCs are DHCP clients and start with no address.
 
-## Starting state:
+## Starting state
 
 R1 had its LAN address and nothing else, and no DHCP bindings:
 
@@ -71,7 +71,7 @@ FastEthernet0 Connection:(default port)
    DHCP Servers....................: 0.0.0.0
 ```
 
-## Key configuration:
+## Key configuration
 
 ### R1 as a DHCP server:
 
