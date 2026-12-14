@@ -16,6 +16,7 @@
 - [OSI Model](network-fundamentals/03-osi-model/notes.md)
 - [Interface Configuration](network-fundamentals/07-interface-configuration/notes.md)
 - [CDP & LLDP](network-fundamentals/30-cdp-and-lldp/notes.md)
+- [GRE Tunnels](network-fundamentals/46-gre-tunnels/notes.md)
 </details>
 
 <details>
