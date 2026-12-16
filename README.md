@@ -2,7 +2,7 @@
 
 <p align="center">Documenting my CCNA prep — networking fundamentals, Packet Tracer labs, and key concepts as I study toward certification.</p>
 
-**Status:** Currently studying GRE Tunnels
+**Status:** Currently studying Wireless LANs
 
 ---
 
@@ -17,6 +17,7 @@
 - [Interface Configuration](network-fundamentals/07-interface-configuration/notes.md)
 - [CDP & LLDP](network-fundamentals/30-cdp-and-lldp/notes.md)
 - [GRE Tunnels](network-fundamentals/46-gre-tunnels/notes.md)
+- [Wireless LANs](network-fundamentals/47-wireless-lans/notes.md)
 </details>
 
 <details>
